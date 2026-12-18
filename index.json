@@ -8,7 +8,7 @@
       "id": "lisav_tools",
       "name": "LisaV - Tools",
       "tagline": "Bake UV vertical, Normal/Spec, Vertex Paint, Pesos GTA V e DDS",
-      "version": "2.6.0",
+      "version": "2.6.1",
       "type": "add-on",
       "maintainer": "LisaV <lisavcode>",
       "license": [
@@ -23,9 +23,9 @@
         "Rigging",
         "Material"
       ],
-      "archive_url": "./lisav_tools-2.6.0.zip",
-      "archive_size": 162794,
-      "archive_hash": "sha256:10836559e042ce6212563c008940959bddab7673226506d0b66095f7eb8b1d83"
+      "archive_url": "./lisav_tools-2.6.1.zip",
+      "archive_size": 162779,
+      "archive_hash": "sha256:687e257d62ce12436e2ab4c887f2042002ec66505a8c2e75297a2b8f17461336"
     }
   ]
 }
