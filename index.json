@@ -8,7 +8,7 @@
       "id": "lisav_tools",
       "name": "LisaV - Tools",
       "tagline": "Bake UV vertical, Normal/Spec, Vertex Paint, Pesos GTA V e DDS",
-      "version": "3.0.0",
+      "version": "3.1.1",
       "type": "add-on",
       "maintainer": "LisaV <lisavcode>",
       "license": [
@@ -23,33 +23,9 @@
         "Rigging",
         "Material"
       ],
-      "archive_url": "./lisav_tools-3.0.0.zip",
-      "archive_size": 170999,
-      "archive_hash": "sha256:d2772d26d393b3b7fe6c8f8fd3dcbe2a8911a9ac5b055e58568f4fa3166aed91"
-    },
-    {
-      "schema_version": "1.0.0",
-      "id": "lisav_tools",
-      "name": "LisaV - Tools",
-      "tagline": "Bake UV vertical, Normal/Spec, Vertex Paint, Pesos GTA V e DDS",
-      "version": "3.1.0",
-      "type": "add-on",
-      "maintainer": "LisaV <lisavcode>",
-      "license": [
-        "SPDX:GPL-3.0-or-later"
-      ],
-      "blender_version_min": "4.2.0",
-      "permissions": {
-        "files": "Salvar texturas assadas, mapas Normal/Spec e convers\u00e3o DDS"
-      },
-      "tags": [
-        "UV",
-        "Rigging",
-        "Material"
-      ],
-      "archive_url": "./lisav_tools-3.1.0.zip",
-      "archive_size": 171410,
-      "archive_hash": "sha256:ad17aad555394033ae00c04754e8eb67fa7aa0185101bb7927ed52306511d1d7"
+      "archive_url": "./lisav_tools-3.1.1.zip",
+      "archive_size": 171562,
+      "archive_hash": "sha256:eccef829f05a4d7cbb804ad3c65081b764d89f3ec743814dfd95b87e25870219"
     }
   ]
 }
